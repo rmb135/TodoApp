@@ -1,13 +1,16 @@
 import { unref, withCtx, createVNode, useSSRContext } from "vue";
 import { ssrRenderComponent } from "vue/server-renderer";
 import { _ as _sfc_main$1 } from "./AuthenticatedLayout-8TbwyeTu.js";
-import _sfc_main$4 from "./DeleteUserForm-JErP_Yl2.js";
+import _sfc_main$5 from "./DeleteUserForm-A4r0o46Y.js";
 import _sfc_main$3 from "./UpdatePasswordForm-62Fx1gq2.js";
 import _sfc_main$2 from "./UpdateProfileInformationForm-BlqLV5MH.js";
+import _sfc_main$4 from "./TwoFactorAuthenticationForm-BLWLAIpw.js";
 import { Head } from "@inertiajs/vue3";
 import "./ApplicationLogo-B2173abF.js";
 import "./_plugin-vue_export-helper-1tPrXgE0.js";
+import "./Modal-D22yuHAj.js";
 import "./TextInput-SoXY5mdM.js";
+import "./SecondaryButton-LDrkuGEt.js";
 import "./PrimaryButton-CIooT64n.js";
 const _sfc_main = {
   __name: "Edit",
@@ -18,6 +21,10 @@ const _sfc_main = {
     },
     status: {
       type: String
+    },
+    sessions: {
+      type: Array,
+      default: () => []
     }
   },
   setup(__props) {
@@ -46,6 +53,8 @@ const _sfc_main = {
             _push2(ssrRenderComponent(_sfc_main$3, { class: "max-w-xl" }, null, _parent2, _scopeId));
             _push2(`</div><div class="bg-white p-4 shadow sm:rounded-lg sm:p-8"${_scopeId}>`);
             _push2(ssrRenderComponent(_sfc_main$4, { class: "max-w-xl" }, null, _parent2, _scopeId));
+            _push2(`</div><div class="bg-white p-4 shadow sm:rounded-lg sm:p-8"${_scopeId}>`);
+            _push2(ssrRenderComponent(_sfc_main$5, { class: "max-w-xl" }, null, _parent2, _scopeId));
             _push2(`</div></div></div>`);
           } else {
             return [
@@ -63,6 +72,9 @@ const _sfc_main = {
                   ]),
                   createVNode("div", { class: "bg-white p-4 shadow sm:rounded-lg sm:p-8" }, [
                     createVNode(_sfc_main$4, { class: "max-w-xl" })
+                  ]),
+                  createVNode("div", { class: "bg-white p-4 shadow sm:rounded-lg sm:p-8" }, [
+                    createVNode(_sfc_main$5, { class: "max-w-xl" })
                   ])
                 ])
               ])

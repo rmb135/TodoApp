@@ -3,14 +3,20 @@
     "/build/assets/_plugin-vue_export-helper-1tPrXgE0.js"
   ],
   "node_modules/laravel-vite-plugin/inertia-helpers/index.js": [],
+  "resources/js/Components/ActionSection.vue": [
+    "/build/assets/TwoFactorAuthenticationForm-BLWLAIpw.js"
+  ],
   "resources/js/Components/ApplicationLogo.vue": [
     "/build/assets/ApplicationLogo-B2173abF.js"
   ],
   "resources/js/Components/Checkbox.vue": [
     "/build/assets/Login-DRi5UVTK.js"
   ],
+  "resources/js/Components/ConfirmsPassword.vue": [
+    "/build/assets/TwoFactorAuthenticationForm-BLWLAIpw.js"
+  ],
   "resources/js/Components/DangerButton.vue": [
-    "/build/assets/DeleteUserForm-JErP_Yl2.js"
+    "/build/assets/Modal-D22yuHAj.js"
   ],
   "resources/js/Components/Dropdown.vue": [
     "/build/assets/AuthenticatedLayout-8TbwyeTu.js"
@@ -25,7 +31,7 @@
     "/build/assets/TextInput-SoXY5mdM.js"
   ],
   "resources/js/Components/Modal.vue": [
-    "/build/assets/DeleteUserForm-JErP_Yl2.js"
+    "/build/assets/Modal-D22yuHAj.js"
   ],
   "resources/js/Components/NavLink.vue": [
     "/build/assets/AuthenticatedLayout-8TbwyeTu.js"
@@ -37,7 +43,7 @@
     "/build/assets/AuthenticatedLayout-8TbwyeTu.js"
   ],
   "resources/js/Components/SecondaryButton.vue": [
-    "/build/assets/DeleteUserForm-JErP_Yl2.js"
+    "/build/assets/SecondaryButton-LDrkuGEt.js"
   ],
   "resources/js/Components/TextInput.vue": [
     "/build/assets/TextInput-SoXY5mdM.js"
@@ -63,17 +69,38 @@
   "resources/js/Pages/Auth/ResetPassword.vue": [
     "/build/assets/ResetPassword-BOn41g0a.js"
   ],
+  "resources/js/Pages/Auth/TwoFactorChallenge.vue": [
+    "/build/assets/TwoFactorChallenge-ChRpQtpa.js"
+  ],
   "resources/js/Pages/Auth/VerifyEmail.vue": [
     "/build/assets/VerifyEmail-giyvWrLQ.js"
   ],
+  "resources/js/Pages/Categories/Create.vue": [
+    "/build/assets/Create-WUDMe2dV.js"
+  ],
+  "resources/js/Pages/Categories/Edit.vue": [
+    "/build/assets/Edit-BmtrY7s2.js"
+  ],
+  "resources/js/Pages/Categories/Index.vue": [
+    "/build/assets/Index-CfhAaPOv.js"
+  ],
+  "resources/js/Pages/Categories/Show.vue": [
+    "/build/assets/Show-CzkaBvE2.js"
+  ],
   "resources/js/Pages/Dashboard.vue": [
-    "/build/assets/Dashboard-Qlznxtup.js"
+    "/build/assets/Dashboard-snxU9SLF.js"
+  ],
+  "resources/js/Pages/Home.vue": [
+    "/build/assets/Home-BG4WZRFm.js"
   ],
   "resources/js/Pages/Profile/Edit.vue": [
-    "/build/assets/Edit-DP2r3h5l.js"
+    "/build/assets/Edit-BLbU_Sm_.js"
   ],
   "resources/js/Pages/Profile/Partials/DeleteUserForm.vue": [
-    "/build/assets/DeleteUserForm-JErP_Yl2.js"
+    "/build/assets/DeleteUserForm-A4r0o46Y.js"
+  ],
+  "resources/js/Pages/Profile/Partials/TwoFactorAuthenticationForm.vue": [
+    "/build/assets/TwoFactorAuthenticationForm-BLWLAIpw.js"
   ],
   "resources/js/Pages/Profile/Partials/UpdatePasswordForm.vue": [
     "/build/assets/UpdatePasswordForm-62Fx1gq2.js"
@@ -81,8 +108,17 @@
   "resources/js/Pages/Profile/Partials/UpdateProfileInformationForm.vue": [
     "/build/assets/UpdateProfileInformationForm-BlqLV5MH.js"
   ],
-  "resources/js/Pages/Welcome.vue": [
-    "/build/assets/Welcome-DMaBece4.js"
+  "resources/js/Pages/Todos/Create.vue": [
+    "/build/assets/Create-Dh7jIfl6.js"
+  ],
+  "resources/js/Pages/Todos/Edit.vue": [
+    "/build/assets/Edit-Dx8B9M5H.js"
+  ],
+  "resources/js/Pages/Todos/Index.vue": [
+    "/build/assets/Index-CgFlrBQq.js"
+  ],
+  "resources/js/Pages/Todos/Show.vue": [
+    "/build/assets/Show-DexOkuwi.js"
   ],
   "resources/js/ssr.js": [],
   "vendor/tightenco/ziggy/dist/index.js": []

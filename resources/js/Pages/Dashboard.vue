@@ -9,7 +9,7 @@ import {
     CalendarIcon,
     FireIcon,
     FolderIcon,
-    TrendingUpIcon,
+    ChartBarIcon,
     ArchiveBoxIcon
 } from '@heroicons/vue/24/outline';
 import { computed } from 'vue';
@@ -33,7 +33,7 @@ const getInsightIcon = (iconName) => {
         CalendarIcon,
         FireIcon,
         FolderIcon,
-        TrendingUpIcon,
+        ChartBarIcon,
         ArchiveBoxIcon
     };
     return icons[iconName] || ExclamationTriangleIcon;
